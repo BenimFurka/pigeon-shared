@@ -31,6 +31,7 @@ export interface ClientConfigShape {
         };
         experimental: {
             enableFullEditor: boolean;
+            advancedAppearance: boolean;
         };
     };
 }
@@ -65,7 +66,8 @@ export function createClientConfig(serverDefaults: ServerDefaults, meta: ClientC
                 sound: true
             },
             experimental: {
-                enableFullEditor: true
+                enableFullEditor: true,
+                advancedAppearance: false
             }
         }
     };

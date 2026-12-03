@@ -75,7 +75,8 @@ export interface RelationshipInfo {
 export enum ChatType {
     DM = 'DM',
     GROUP = 'GROUP',
-    CHANNEL = 'CHANNEL'
+    CHANNEL = 'CHANNEL',
+    SAVED = 'SAVED'
 }
 
 export interface Chat {

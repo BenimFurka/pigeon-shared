@@ -10,6 +10,7 @@
   --radius-md: 12px;
   --color-on-accent: #FAFAFA;
   --color-button-text: var(--color-on-accent);
+  --color-button-text-muted: color-mix(in srgb, var(--color-button-text) 62%, transparent);
   --bubble-own-bg: var(--color-accent);
   --bubble-own-fg: var(--color-on-accent);
   --bubble-other-bg: var(--color-bg-elevated);
@@ -167,9 +168,9 @@
 }
 :root[data-theme=light] {
   color-scheme: light;
-  --bg-l: 0.94;
+  --bg-l: 0.98;
   --bg-c: 0.0017;
-  --elev-delta: 0.06;
+  --elev-delta: -0.1;
   --elev-c: 0;
   --overlay-subtle: color-mix(in srgb, var(--color-text) 6%, transparent);
   --overlay-muted: color-mix(in srgb, var(--color-text) 10%, transparent);
@@ -187,7 +188,7 @@
   --color-accent: oklch(var(--accent-l) var(--accent-c) var(--hue-accent));
   --color-accent-soft: color-mix(in oklab, var(--color-accent) 14%, transparent);
   --color-accent-hover: oklch(var(--accent-l-hover) var(--accent-c) var(--hue-accent));
-  --color-border: #e5e7eb;
+  --color-border: #d0d5dd;
   --color-text: #111827;
   --color-text-muted: #656c76;
   --color-danger: #dc2626;
@@ -249,11 +250,11 @@
 :root[data-theme=light][data-mod-oled=on] {
   --bg-l: 1;
   --bg-c: 0;
-  --elev-delta: 0;
+  --elev-delta: -0.1;
   --elev-c: 0;
 }
 :root[data-theme=light][data-mod-dim=on] {
-  --elev-delta: 0.016;
+  --elev-delta: -0.05;
   --color-text-muted: #7c838f;
   --surface-glass: rgba(0, 0, 0, 0.025);
 }
@@ -261,7 +262,7 @@
   --color-border: #98a0ad;
   --color-text: #000000;
   --color-text-muted: #4a505c;
-  --elev-delta: 0;
+  --elev-delta: -0.14;
 }
 :root[data-own-bubble=neutral] {
   --bubble-own-bg: var(--color-bg-elevated);
@@ -356,9 +357,9 @@
 
 .palette-preview[data-variant=light] {
   color-scheme: light;
-  --bg-l: 0.94;
+  --bg-l: 0.98;
   --bg-c: 0.0017;
-  --elev-delta: 0.06;
+  --elev-delta: -0.1;
   --elev-c: 0;
   --overlay-subtle: color-mix(in srgb, var(--color-text) 6%, transparent);
   --overlay-muted: color-mix(in srgb, var(--color-text) 10%, transparent);
@@ -376,7 +377,7 @@
   --color-accent: oklch(var(--accent-l) var(--accent-c) var(--hue-accent));
   --color-accent-soft: color-mix(in oklab, var(--color-accent) 14%, transparent);
   --color-accent-hover: oklch(var(--accent-l-hover) var(--accent-c) var(--hue-accent));
-  --color-border: #e5e7eb;
+  --color-border: #d0d5dd;
   --color-text: #111827;
   --color-text-muted: #656c76;
   --color-danger: #dc2626;

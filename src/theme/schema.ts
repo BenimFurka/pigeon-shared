@@ -87,6 +87,7 @@ export const NON_FILE_TOKENS = [
 	'--color-accent-hover',
 	'--color-on-accent',
 	'--color-button-text',
+	'--color-button-text-muted',
 	'--bubble-own-bg',
 	'--bubble-own-fg',
 	'--bubble-other-bg',
